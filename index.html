@@ -1,4 +1,6 @@
-<html lang="zh-CN"><head>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>集团人力数据分析看板</title>
@@ -120,7 +122,7 @@
         <button class="header-btn" onclick="exportImage()">📷 导出图片</button>
       </div>
     </div>
-    <div id="header-date">集团截止于 2026年5月12日 | 数据来源：ZT + GF + 体系外 | 生成时间：<span id="gen-time">2026-05-18</span></div>
+    <div id="header-date">集团截止于 2026年5月12日 | 数据来源：ZT + GF + 体系外 | 生成时间：<span id="gen-time">2026-05-14</span></div>
   </div>
 </div>
 
@@ -137,19 +139,19 @@
 <div id="overview-fixed">
   <div class="ov-section">
     <div class="ov-section-label">在职总数</div>
-    <div class="ov-row" id="row-active"><div class="ov-card group-card blue-card"><div class="bu-name">集团</div><div class="big-num">1,784</div></div><div class="ov-card blue-card"><div class="bu-name">LBU</div><div class="big-num">314</div></div><div class="ov-card blue-card"><div class="bu-name">FBU</div><div class="big-num">526</div></div><div class="ov-card blue-card"><div class="bu-name">ABU</div><div class="big-num">64</div></div><div class="ov-card blue-card"><div class="bu-name">PBU</div><div class="big-num">104</div></div><div class="ov-card blue-card"><div class="bu-name">GEU</div><div class="big-num">187</div></div><div class="ov-card blue-card"><div class="bu-name">GUS</div><div class="big-num">328</div></div><div class="ov-card blue-card"><div class="bu-name">HQU_HRAS</div><div class="big-num">96</div></div><div class="ov-card blue-card"><div class="bu-name">HQU_FES</div><div class="big-num">102</div></div><div class="ov-card blue-card"><div class="bu-name">HQU_技术部</div><div class="big-num">22</div></div><div class="ov-card blue-card"><div class="bu-name">HQU_其他</div><div class="big-num">41</div></div></div>
+    <div class="ov-row" id="row-active"></div>
   </div>
   <div class="ov-section">
     <div class="ov-section-label">满编率</div>
-    <div class="ov-row" id="row-fill"><div class="ov-card group-card fill-card"><div class="bu-name">集团</div><div class="big-num">73%</div><div class="small-info">编制2492/占编1816</div></div><div class="ov-card fill-card"><div class="bu-name">LBU</div><div class="big-num">81%</div><div class="small-info">编制376/占编305</div></div><div class="ov-card fill-card low-fill"><div class="bu-name">FBU</div><div class="big-num">66%</div><div class="small-info">编制836/占编552</div></div><div class="ov-card fill-card low-fill"><div class="bu-name">ABU</div><div class="big-num">60%</div><div class="small-info">编制111/占编67</div></div><div class="ov-card fill-card"><div class="bu-name">PBU</div><div class="big-num">93%</div><div class="small-info">编制115/占编107</div></div><div class="ov-card fill-card low-fill"><div class="bu-name">GEU</div><div class="big-num">61%</div><div class="small-info">编制317/占编193</div></div><div class="ov-card fill-card low-fill"><div class="bu-name">GUS</div><div class="big-num">78%</div><div class="small-info">编制413/占编322</div></div><div class="ov-card fill-card"><div class="bu-name">HQU_HRAS</div><div class="big-num">86%</div><div class="small-info">编制117/占编101</div></div><div class="ov-card fill-card"><div class="bu-name">HQU_FES</div><div class="big-num">88%</div><div class="small-info">编制119/占编105</div></div><div class="ov-card fill-card"><div class="bu-name">HQU_技术部</div><div class="big-num">85%</div><div class="small-info">编制26/占编22</div></div><div class="ov-card fill-card low-fill"><div class="bu-name">HQU_其他</div><div class="big-num">67%</div><div class="small-info">编制62/占编42</div></div></div>
+    <div class="ov-row" id="row-fill"></div>
   </div>
   <div class="ov-section">
     <div class="ov-section-label">累计入职</div>
-    <div class="ov-row" id="row-join"><div class="ov-card group-card green-card"><div class="bu-name">集团</div><div class="big-num">458</div></div><div class="ov-card green-card"><div class="bu-name">LBU</div><div class="big-num">84</div></div><div class="ov-card green-card"><div class="bu-name">FBU</div><div class="big-num">98</div></div><div class="ov-card green-card"><div class="bu-name">ABU</div><div class="big-num">31</div></div><div class="ov-card green-card"><div class="bu-name">PBU</div><div class="big-num">13</div></div><div class="ov-card green-card"><div class="bu-name">GEU</div><div class="big-num">60</div></div><div class="ov-card green-card"><div class="bu-name">GUS</div><div class="big-num">124</div></div><div class="ov-card green-card"><div class="bu-name">HQU_HRAS</div><div class="big-num">20</div></div><div class="ov-card green-card"><div class="bu-name">HQU_FES</div><div class="big-num">22</div></div><div class="ov-card green-card"><div class="bu-name">HQU_技术部</div><div class="big-num">4</div></div><div class="ov-card green-card"><div class="bu-name">HQU_其他</div><div class="big-num">2</div></div></div>
+    <div class="ov-row" id="row-join"></div>
   </div>
   <div class="ov-section" style="margin-bottom:0">
     <div class="ov-section-label">累计离职</div>
-    <div class="ov-row" id="row-resign"><div class="ov-card group-card red-card"><div class="bu-name">集团</div><div class="big-num">253</div></div><div class="ov-card red-card"><div class="bu-name">LBU</div><div class="big-num">43</div></div><div class="ov-card red-card"><div class="bu-name">FBU</div><div class="big-num">59</div></div><div class="ov-card red-card"><div class="bu-name">ABU</div><div class="big-num">13</div></div><div class="ov-card red-card"><div class="bu-name">PBU</div><div class="big-num">17</div></div><div class="ov-card red-card"><div class="bu-name">GEU</div><div class="big-num">33</div></div><div class="ov-card red-card"><div class="bu-name">GUS</div><div class="big-num">60</div></div><div class="ov-card red-card"><div class="bu-name">HQU_HRAS</div><div class="big-num">14</div></div><div class="ov-card red-card"><div class="bu-name">HQU_FES</div><div class="big-num">14</div></div><div class="ov-card red-card"><div class="bu-name">HQU_技术部</div><div class="big-num">0</div></div><div class="ov-card red-card"><div class="bu-name">HQU_其他</div><div class="big-num">0</div></div></div>
+    <div class="ov-row" id="row-resign"></div>
   </div>
 </div>
 
@@ -168,29 +170,29 @@
     <div class="charts-grid">
       <div class="chart-card">
         <div class="chart-title">BU编制与在职对比</div>
-        <div class="chart-wrap-tall"><canvas id="chart-fill-rate" width="497" height="630" style="display: block; box-sizing: border-box; height: 630px; width: 497px;"></canvas></div>
+        <div class="chart-wrap-tall"><canvas id="chart-fill-rate"></canvas></div>
       </div>
       <div class="chart-card">
         <div class="chart-title">各层级编制与在职对比</div>
-        <div class="chart-wrap-tall"><canvas id="chart-level-fill" width="497" height="630" style="display: block; box-sizing: border-box; height: 630px; width: 497px;"></canvas></div>
+        <div class="chart-wrap-tall"><canvas id="chart-level-fill"></canvas></div>
       </div>
       <div class="chart-card">
         <div class="chart-title">BU月度在职人数趋势</div>
-        <div class="chart-wrap-tall"><canvas id="chart-active-monthly" width="497" height="630" style="display: block; box-sizing: border-box; height: 630px; width: 497px;"></canvas></div>
+        <div class="chart-wrap-tall"><canvas id="chart-active-monthly"></canvas></div>
       </div>
     </div>
     <div class="charts-grid">
       <div class="chart-card">
         <div class="chart-title">月度入离职净变化</div>
-        <div class="chart-wrap"><canvas id="chart-net-monthly" width="497" height="420" style="display: block; box-sizing: border-box; height: 420px; width: 497px;"></canvas></div>
+        <div class="chart-wrap"><canvas id="chart-net-monthly"></canvas></div>
       </div>
       <div class="chart-card">
         <div class="chart-title">集团新老员工结构</div>
-        <div class="chart-wrap"><canvas id="chart-new-old-pie" width="497" height="420" style="display: block; box-sizing: border-box; height: 420px; width: 497px;"></canvas></div>
+        <div class="chart-wrap"><canvas id="chart-new-old-pie"></canvas></div>
       </div>
       <div class="chart-card">
         <div class="chart-title">BU新老员工构成</div>
-        <div class="chart-wrap"><canvas id="chart-new-old-bu" width="497" height="420" style="display: block; box-sizing: border-box; height: 420px; width: 497px;"></canvas></div>
+        <div class="chart-wrap"><canvas id="chart-new-old-bu"></canvas></div>
       </div>
     </div>
   </div>
@@ -211,7 +213,7 @@
       </div>
       <div class="bu-filter-bar" style="margin:0;padding:0;border:0;background:none;box-shadow:none;flex:1">
         <label style="margin-left:10px">按BU筛选：</label>
-        <div id="join-bu-checkboxes" style="display:inline"><label class="bu-checkbox"><input type="checkbox" value="LBU" checked="" onchange="updateJoinBUFilter()"><span>LBU</span></label><label class="bu-checkbox"><input type="checkbox" value="FBU" checked="" onchange="updateJoinBUFilter()"><span>FBU</span></label><label class="bu-checkbox"><input type="checkbox" value="ABU" checked="" onchange="updateJoinBUFilter()"><span>ABU</span></label><label class="bu-checkbox"><input type="checkbox" value="PBU" checked="" onchange="updateJoinBUFilter()"><span>PBU</span></label><label class="bu-checkbox"><input type="checkbox" value="GEU" checked="" onchange="updateJoinBUFilter()"><span>GEU</span></label><label class="bu-checkbox"><input type="checkbox" value="GUS" checked="" onchange="updateJoinBUFilter()"><span>GUS</span></label><label class="bu-checkbox"><input type="checkbox" value="HQU_HRAS" checked="" onchange="updateJoinBUFilter()"><span>HQU_HRAS</span></label><label class="bu-checkbox"><input type="checkbox" value="HQU_FES" checked="" onchange="updateJoinBUFilter()"><span>HQU_FES</span></label><label class="bu-checkbox"><input type="checkbox" value="HQU_技术部" checked="" onchange="updateJoinBUFilter()"><span>HQU_技术部</span></label><label class="bu-checkbox"><input type="checkbox" value="HQU_其他" checked="" onchange="updateJoinBUFilter()"><span>HQU_其他</span></label></div>
+        <div id="join-bu-checkboxes" style="display:inline"></div>
         <button class="bu-filter-btn" onclick="selectAllJoinBU()">全选</button>
         <button class="bu-filter-btn" onclick="clearAllJoinBU()">清除</button>
       </div>
@@ -219,11 +221,11 @@
     <div class="charts-grid-2">
       <div class="chart-card">
         <div class="chart-title">集团及BU月度入职趋势</div>
-        <div class="chart-wrap-high"><canvas id="chart-join-monthly-total" height="0" width="0" style="display: block; box-sizing: border-box; height: 0px; width: 0px;"></canvas></div>
+        <div class="chart-wrap-high"><canvas id="chart-join-monthly-total"></canvas></div>
       </div>
       <div class="chart-card">
         <div class="chart-title">BU月度入职人数构成</div>
-        <div class="chart-wrap-high"><canvas id="chart-join-monthly-bu" height="0" width="0" style="display: block; box-sizing: border-box; height: 0px; width: 0px;"></canvas></div>
+        <div class="chart-wrap-high"><canvas id="chart-join-monthly-bu"></canvas></div>
       </div>
     </div>
     <div class="charts-grid">
@@ -328,7 +330,7 @@
       </div>
       <div class="bu-filter-bar" style="margin:0;padding:0;border:0;background:none;box-shadow:none;flex:1">
         <label style="margin-left:10px">按BU筛选：</label>
-        <div id="resign-bu-checkboxes" style="display:inline"><label class="bu-checkbox"><input type="checkbox" value="LBU" checked="" onchange="updateResignBUFilter()"><span>LBU</span></label><label class="bu-checkbox"><input type="checkbox" value="FBU" checked="" onchange="updateResignBUFilter()"><span>FBU</span></label><label class="bu-checkbox"><input type="checkbox" value="ABU" checked="" onchange="updateResignBUFilter()"><span>ABU</span></label><label class="bu-checkbox"><input type="checkbox" value="PBU" checked="" onchange="updateResignBUFilter()"><span>PBU</span></label><label class="bu-checkbox"><input type="checkbox" value="GEU" checked="" onchange="updateResignBUFilter()"><span>GEU</span></label><label class="bu-checkbox"><input type="checkbox" value="GUS" checked="" onchange="updateResignBUFilter()"><span>GUS</span></label><label class="bu-checkbox"><input type="checkbox" value="HQU_HRAS" checked="" onchange="updateResignBUFilter()"><span>HQU_HRAS</span></label><label class="bu-checkbox"><input type="checkbox" value="HQU_FES" checked="" onchange="updateResignBUFilter()"><span>HQU_FES</span></label><label class="bu-checkbox"><input type="checkbox" value="HQU_技术部" checked="" onchange="updateResignBUFilter()"><span>HQU_技术部</span></label><label class="bu-checkbox"><input type="checkbox" value="HQU_其他" checked="" onchange="updateResignBUFilter()"><span>HQU_其他</span></label></div>
+        <div id="resign-bu-checkboxes" style="display:inline"></div>
         <button class="bu-filter-btn" onclick="selectAllResignBU()">全选</button>
         <button class="bu-filter-btn" onclick="clearAllResignBU()">清除</button>
       </div>
@@ -813,13 +815,13 @@ const D = {
     }
   },
   "total": {
-    "active": 1784,
+    "active": 1785,
     "staff": 2492,
     "filled": 1816,
     "fillRate": 73,
     "joined": 458,
     "resigned": 253,
-    "oldEmployee": 1404,
+    "oldEmployee": 1405,
     "newEmployee": 380,
     "newRetentionRate": 82,
     "activeResign": 163,
@@ -1686,5 +1688,4 @@ window.onload = function() {
   renderResignCharts();
 };
 </script>
-
 </body></html>
